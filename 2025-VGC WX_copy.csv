@@ -1,0 +1,8 @@
+title,tx_freq,rx_freq,tx_sub_audio(CTCSS=freq/DCS=number),rx_sub_audio(CTCSS=freq/DCS=number),tx_power(H/M/L),bandwidth(12500/25000),scan(0=OFF/1=ON),talk_around(0=OFF/1=ON),pre_de_emph_bypass(0=OFF/1=ON),sign(0=OFF/1=ON),tx_dis(0=OFF/1=ON),mute(0=OFF/1=ON),rx_modulation(0=FM/1=AM),tx_modulation(0=FM/1=AM)
+WX-1,162550000,162550000,0,0,H,12500,1,0,0,0,0,0,0,0
+WX-2,162400000,162400000,0,0,H,12500,1,0,0,0,0,0,0,0
+WX-3,162475000,162475000,0,0,H,12500,1,0,0,0,0,0,0,0
+WX-4,162425000,162425000,0,0,H,12500,1,0,0,0,0,0,0,0
+WX-5,162450000,162450000,0,0,H,12500,1,0,0,0,0,0,0,0
+WX-6,162500000,162500000,0,0,H,12500,1,0,0,0,0,0,0,0
+WX-7,162525000,162525000,0,0,H,12500,1,0,0,0,0,0,0,0
