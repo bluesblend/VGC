@@ -1,5 +1,5 @@
 title,tx_freq,rx_freq,tx_sub_audio(CTCSS=freq/DCS=number),rx_sub_audio(CTCSS=freq/DCS=number),tx_power(H/M/L),bandwidth(12500/25000),scan(0=OFF/1=ON),talk_around(0=OFF/1=ON),pre_de_emph_bypass(0=OFF/1=ON),sign(0=OFF/1=ON),tx_dis(0=OFF/1=ON),mute(0=OFF/1=ON),rx_modulation(0=FM/1=AM),tx_modulation(0=FM/1=AM)
-APRS,144390000,144390000,0,0,H,25000,1,0,0,0,0,0,0,0
+APRS,144390000,144390000,0,0,H,25000,1,0,0,0,0,1,0,0
  --A--,467712500,467712500,0,0,H,12500,1,0,0,0,0,0,0,0
 SQUSMI,147600000,147000000,7700,0,H,25000,1,0,0,0,0,0,0,0
 PEMBER,146380000,146980000,0,0,H,25000,1,0,0,0,0,0,0,0
